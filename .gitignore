@@ -1,0 +1,20 @@
+# Chỉ theo dõi các tệp cần để build và kiểm thử sbpipe.
+/*
+!/.gitignore
+!/README.md
+!/btl-sbpipe/
+/btl-sbpipe/*
+!/btl-sbpipe/Makefile
+!/btl-sbpipe/driver/
+!/btl-sbpipe/tests/
+!/btl-sbpipe/scripts/
+!/btl-sbpipe/docs/
+/btl-sbpipe/*/*
+!/btl-sbpipe/driver/Makefile
+!/btl-sbpipe/driver/sbpipe.c
+!/btl-sbpipe/tests/functional.c
+!/btl-sbpipe/tests/stress.c
+!/btl-sbpipe/scripts/build_kernel.sh
+!/btl-sbpipe/scripts/boot.sh
+!/btl-sbpipe/scripts/run_tests.sh
+!/btl-sbpipe/docs/TEST_PLAN.md
